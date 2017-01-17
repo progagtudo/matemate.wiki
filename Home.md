@@ -1,5 +1,4 @@
-# Willkommen
-## Über M.A.T.E.
+# Über M.A.T.E.
 M.A.T.E (Mate, Another Trading Environment) ist ein Kiosk-Verwaltungssystem, welches die folgenden Bereiche abdeckt:
 * Verkauf
 * Einkauf
