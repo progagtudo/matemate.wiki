@@ -6,4 +6,4 @@ M.A.T.E (Mate, Another Trading Environment) ist ein Kiosk-Verwaltungssystem, wel
 * Kundenverwaltung
 * unterstützt bei Finanzverwaltung
 
-M.A.T.E besteht dabei aus einem Backend und beliebig vielen Frontend-Anwendungen.
+M.A.T.E besteht dabei aus einem [Backend](https://github.com/progagtudo/matemate/wiki/Backend) und beliebig vielen Frontend-Anwendungen.
